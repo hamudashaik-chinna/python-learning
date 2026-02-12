@@ -1,0 +1,15 @@
+import numpy as np
+a=np.array(10)
+print(np.max(a))
+b=np.array([10,20]) 
+print(np.max(b))
+c=np.array([10,20,30,40])
+print(np.max(c)) 
+np.arange(200,500,2)
+print(a)
+d=np.eye(3,6)
+print(d)
+import pandas as pd
+a=pd.read_csv("C:\\Users\\admin\\Downloads\\archive.zip")
+df=pd.DataFrame(a)
+print(df.head(50))
